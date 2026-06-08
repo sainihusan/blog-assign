@@ -1,0 +1,10 @@
+node_modules/
+.next/
+dist/
+build/
+.env
+.env.local
+npm-debug.log*
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/data/*.tmp

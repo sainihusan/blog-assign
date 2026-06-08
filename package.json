@@ -1,0 +1,17 @@
+{
+  "name": "mini-blog-notes-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Mini Blog & Notes Manager with Next.js and Express.",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "start:backend": "npm start --prefix backend",
+    "build:frontend": "npm run build --prefix frontend",
+    "example:event-loop": "npm run example:event-loop --prefix backend",
+    "example:stream": "npm run example:stream --prefix backend",
+    "example:cluster": "npm run example:cluster --prefix backend"
+  },
+  "license": "MIT"
+}
